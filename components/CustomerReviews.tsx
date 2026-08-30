@@ -120,7 +120,7 @@ export const CustomerReviews: React.FC = () => {
 
                 {/* Comment */}
                 <p className="text-xs text-gray-300 leading-relaxed font-normal">
-                  "{rev.comment}"
+                  &ldquo;{rev.comment}&rdquo;
                 </p>
               </div>
 
