@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body className="min-h-screen bg-[#070b14] text-gray-100 antialiased selection:bg-[#00a3ff] selection:text-black font-['Cairo',sans-serif]">
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
